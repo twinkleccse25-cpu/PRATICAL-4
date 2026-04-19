@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Information</title>
+</head>
+
+<body>
+
+<center>
+<h1>Student Information</h1>
+
+<table border="1" cellpadding="20" cellspacing="0" width="90%">
+
+<tr bgcolor="green">
+<th><font color="white">Name</font></th>
+<th><font color="white">Age</font></th>
+<th><font color="white">Year</font></th>
+<th><font color="white">Section</font></th>
+<th><font color="white">Course</font></th>
+</tr>
+
+<tr>
+<td>Tamanha</td>
+<td>18</td>
+<td>1st</td>
+<td>A</td>
+<td>Computer Science and Engineering</td>
+</tr>
+
+<tr>
+<td>Twinkle</td>
+<td>17</td>
+<td>1st</td>
+<td>B</td>
+<td>Data Science</td>
+</tr>
+
+<tr>
+<td>Toshika</td>
+<td>19</td>
+<td>1st</td>
+<td>C</td>
+<td>AI and Machine Learning</td>
+</tr>
+
+<tr>
+<td>Tanvi</td>
+<td>19</td>
+<td>2nd</td>
+<td>A</td>
+<td>AI and Robotics</td>
+</tr>
+
+<tr>
+<td>Trisha</td>
+<td>19</td>
+<td>2nd</td>
+<td>E</td>
+<td>Mechanical Engineering</td>
+</tr>
+
+<tr>
+<td>Tina</td>
+<td>19</td>
+<td>1st</td>
+<td>C</td>
+<td>Computer Science and Engineering</td>
+</tr>
+
+</table>
+
+</center>
+
+</body>
+</html>
+
+
